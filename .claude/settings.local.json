@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /h/AiCh/LocalLlmChat -type f -name *.gradle.kts -o -name *.toml -o -name AndroidManifest.xml -o -name *.kt -o -name *.xml)",
+      "Bash(find . -type f ! -path ./.git/* ! -path ./.gradle/* ! -path ./.idea/* ! -path */.*)",
+      "Bash(./gradlew assembleDebug)",
+      "Bash(./gradlew assembleDebug --no-daemon)",
+      "Bash(./gradlew assembleDebug --no-daemon -Djava.net.preferIPv4Stack=true)",
+      "Bash(./gradlew.bat assembleDebug)",
+      "Bash(GRADLE_OPTS=\"-Djava.net.preferIPv4Stack=true\" ./gradlew.bat assembleDebug --stacktrace)"
+    ]
+  }
+}

@@ -1,3 +1,20 @@
 <resources>
     <string name="app_name">LocalLlmChat</string>
+    <string name="refresh">Refresh</string>
+    <string name="retry">Retry</string>
+    <string name="no_models_found">No models found</string>
+    <string name="section_downloaded">DOWNLOADED</string>
+    <string name="section_available">AVAILABLE</string>
+    <string name="delete">Delete</string>
+    <string name="chat">Chat</string>
+    <string name="download">Download</string>
+    <string name="cancel">Cancel</string>
+    <string name="back">Back</string>
+    <string name="loading_model">Loading model into memory…</string>
+    <string name="thinking">Thinking…</string>
+    <string name="input_placeholder">Type a message…</string>
+    <string name="send">Send</string>
+    <string name="stop">Stop</string>
+    <string name="sender_you">You</string>
+    <string name="downloading_model">Downloading model</string>
 </resources>
